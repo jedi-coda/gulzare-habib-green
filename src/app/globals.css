@@ -1,0 +1,113 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --forest-950: #061510;
+  --forest-900: #0a1f10;
+  --forest-800: #0d2818;
+  --forest-700: #0f2d1a;
+  --forest-600: #1a4a2e;
+  --forest-500: #2d6a4f;
+  --gold-500: #c9a84c;
+  --gold-300: #e8d08a;
+  --cream: #f5efe0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--forest-800);
+  color: var(--cream);
+  overflow-x: hidden;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--forest-950);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--gold-500);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--gold-300);
+}
+
+/* Gold text gradient */
+.gold-text {
+  background: linear-gradient(135deg, #c9a84c 0%, #e8d08a 50%, #c9a84c 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Section separator line */
+.gold-line {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #c9a84c, transparent);
+}
+
+/* Islamic pattern overlay */
+.pattern-overlay {
+  position: absolute;
+  inset: 0;
+  opacity: 0.04;
+  pointer-events: none;
+}
+
+/* Progress bar fill animation */
+@keyframes fillBar {
+  from { width: 0%; }
+  to { width: var(--target-width); }
+}
+
+.progress-fill {
+  animation: fillBar 2s ease-out forwards;
+}
+
+/* Donation card hover glow */
+.donation-card {
+  transition: all 0.3s ease;
+}
+.donation-card:hover {
+  box-shadow: 0 0 30px rgba(201, 168, 76, 0.15);
+}
+
+/* Arabic text styling */
+.arabic-quote {
+  direction: rtl;
+  font-size: 1.5rem;
+  line-height: 2.2;
+  letter-spacing: 0.02em;
+}
+
+/* Geometric border */
+.geometric-border {
+  border-image: linear-gradient(90deg, transparent, #c9a84c 20%, #e8d08a 50%, #c9a84c 80%, transparent) 1;
+}
+
+/* Nav blur */
+.nav-blur {
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+/* Community card hover */
+.community-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.community-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 0 32px rgba(201, 168, 76, 0.18);
+}
+
+/* Smooth section transitions */
+section {
+  position: relative;
+}
